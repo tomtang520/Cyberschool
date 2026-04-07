@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Development — CyberSchool</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Cyber<span class="logo-accent">School</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+        <span class="hamburger"></span>
+      </button>
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li class="dropdown">
+          <button type="button" class="dropdown-trigger" aria-expanded="false" aria-haspopup="true">Courses</button>
+          <ul class="dropdown-menu" role="menu">
+            <li><a href="web-dev.html" role="menuitem">Web Development</a></li>
+            <li><a href="data-science.html" role="menuitem">Data Science</a></li>
+            <li><a href="cybersecurity.html" role="menuitem">Cybersecurity</a></li>
+            <li><a href="ai-ml.html" role="menuitem">AI / ML</a></li>
+          </ul>
+        </li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="index.html#contact" class="btn-nav">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-hero scroll-reveal">
+    <h1>Web Development</h1>
+    <p>From semantic markup to full-stack APIs—five modules with expandable lessons you can follow in order.</p>
+  </header>
+
+  <div class="modules" data-accordion-single>
+    <div class="module">
+      <button class="module-header" type="button" aria-expanded="false">
+        <span>Module 1 — HTML &amp; CSS</span>
+        <span class="module-chevron" aria-hidden="true">›</span>
+      </button>
+      <div class="module-body">
+        <ul>
+          <li>Lesson: Document structure, accessibility, and SEO basics</li>
+          <li>Lesson: Layout with Flexbox and CSS Grid</li>
+          <li>Lesson: Responsive design and fluid typography</li>
+          <li>Lesson: Mini project — landing page</li>
+        </ul>
+      </div>
+    </div>
+    <div class="module">
+      <button class="module-header" type="button" aria-expanded="false">
+        <span>Module 2 — JavaScript</span>
+        <span class="module-chevron" aria-hidden="true">›</span>
+      </button>
+      <div class="module-body">
+        <ul>
+          <li>Lesson: Syntax, functions, and modules</li>
+          <li>Lesson: DOM events and async programming</li>
+          <li>Lesson: Fetch API and error handling</li>
+          <li>Lesson: Mini project — interactive UI</li>
+        </ul>
+      </div>
+    </div>
+    <div class="module">
+      <button class="module-header" type="button" aria-expanded="false">
+        <span>Module 3 — React</span>
+        <span class="module-chevron" aria-hidden="true">›</span>
+      </button>
+      <div class="module-body">
+        <ul>
+          <li>Lesson: Components, props, and state</li>
+          <li>Lesson: Hooks and data fetching patterns</li>
+          <li>Lesson: Routing and client-side navigation</li>
+          <li>Lesson: Mini project — dashboard shell</li>
+        </ul>
+      </div>
+    </div>
+    <div class="module">
+      <button class="module-header" type="button" aria-expanded="false">
+        <span>Module 4 — Node.js</span>
+        <span class="module-chevron" aria-hidden="true">›</span>
+      </button>
+      <div class="module-body">
+        <ul>
+          <li>Lesson: HTTP servers and REST conventions</li>
+          <li>Lesson: Middleware, validation, and security headers</li>
+          <li>Lesson: Databases and migrations (intro)</li>
+          <li>Lesson: Mini project — JSON API</li>
+        </ul>
+      </div>
+    </div>
+    <div class="module">
+      <button class="module-header" type="button" aria-expanded="false">
+        <span>Module 5 — Capstone</span>
+        <span class="module-chevron" aria-hidden="true">›</span>
+      </button>
+      <div class="module-body">
+        <ul>
+          <li>Milestone: Requirements, wireframes, and scope</li>
+          <li>Milestone: End-to-end feature slice</li>
+          <li>Milestone: Deploy, monitor, and document</li>
+          <li>Deliverable: Portfolio-ready app + README</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <h3>CyberSchool</h3>
+        <p>Practical tech education for curious builders.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Courses</h4>
+        <a href="web-dev.html">Web Dev</a>
+        <a href="data-science.html">Data Science</a>
+        <a href="cybersecurity.html">Cybersecurity</a>
+        <a href="ai-ml.html">AI / ML</a>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 CyberSchool. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

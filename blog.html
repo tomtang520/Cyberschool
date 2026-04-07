@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog — CyberSchool</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Cyber<span class="logo-accent">School</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+        <span class="hamburger"></span>
+      </button>
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li class="dropdown">
+          <button type="button" class="dropdown-trigger" aria-expanded="false" aria-haspopup="true">Courses</button>
+          <ul class="dropdown-menu" role="menu">
+            <li><a href="web-dev.html" role="menuitem">Web Development</a></li>
+            <li><a href="data-science.html" role="menuitem">Data Science</a></li>
+            <li><a href="cybersecurity.html" role="menuitem">Cybersecurity</a></li>
+            <li><a href="ai-ml.html" role="menuitem">AI / ML</a></li>
+          </ul>
+        </li>
+        <li><a href="blog.html" class="active">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="index.html#contact" class="btn-nav">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="section scroll-reveal">
+    <h1 class="section-title">Blog</h1>
+    <p class="section-lead">Notes on security, data, models, and front-end craft—short enough to finish with coffee.</p>
+
+    <div class="article-list">
+      <article id="threats">
+        <h2>Cybersecurity Threats in 2026</h2>
+        <p class="article-meta">April 4, 2026 · Security</p>
+        <p>
+          Attackers continue to automate reconnaissance and tailor phishing with generative content. Organizations are prioritizing identity resilience (MFA, session hygiene), software supply-chain visibility, and faster patching for internet-facing systems. For learners, the through-line is simple: understand your assets, assume breach, and practice incident response before the emergency.
+        </p>
+        <ul>
+          <li>Identity-first defenses beat perimeter-only thinking.</li>
+          <li>Tabletop exercises reveal gaps that tooling alone cannot fix.</li>
+          <li>Responsible disclosure and ethics matter as much as technique.</li>
+        </ul>
+      </article>
+
+      <article id="python">
+        <h2>Python for Modern Data Work</h2>
+        <p class="article-meta">March 30, 2026 · Data</p>
+        <p>
+          Python remains the default glue language for analysis because the ecosystem moves together: notebooks, dataframe libraries, and ML tools share conventions. That said, performance-critical paths increasingly pair Python with specialized engines or compiled extensions—so learn Python deeply, but stay curious about where bottlenecks actually live in your pipeline.
+        </p>
+        <ul>
+          <li>Prefer small, reproducible environments per project.</li>
+          <li>Invest in tests for data transforms—not only application code.</li>
+          <li>Visualization is a decision tool, not a decoration.</li>
+        </ul>
+      </article>
+
+      <article id="llm">
+        <h2>LLM Fine-Tuning: A Practical Map</h2>
+        <p class="article-meta">March 18, 2026 · AI</p>
+        <p>
+          Fine-tuning is rarely “train and forget.” It is dataset hygiene, evaluation design, and deployment guardrails. Start with a crisp objective (style? domain accuracy? tool use?), choose a baseline prompt strategy, and only then decide whether supervised fine-tuning is worth the maintenance cost. Measure on held-out tasks that mirror production—not generic trivia accuracy alone.
+        </p>
+        <ul>
+          <li>Data quality beats raw quantity; label errors become model errors.</li>
+          <li>Use a fixed eval suite before/after each change.</li>
+          <li>Plan for model updates and rollback paths in production.</li>
+        </ul>
+      </article>
+
+      <article id="css">
+        <h2>Modern CSS for Maintainable UI</h2>
+        <p class="article-meta">March 10, 2026 · Web</p>
+        <p>
+          Layout is largely solved by Flexbox and Grid; the harder problems are consistency and theming. Design tokens (spacing, radii, colors), predictable component primitives, and accessible defaults save more time than chasing novel features. Reach for new CSS when it removes complexity—not when it impresses a conference talk.
+        </p>
+        <ul>
+          <li>Prefer semantic HTML; style hooks should not fight accessibility.</li>
+          <li>Container queries help components adapt without global breakpoints everywhere.</li>
+          <li>Dark themes need contrast checks, not only inverted colors.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <h3>CyberSchool</h3>
+        <p>Practical tech education for curious builders.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Courses</h4>
+        <a href="web-dev.html">Web Dev</a>
+        <a href="data-science.html">Data Science</a>
+        <a href="cybersecurity.html">Cybersecurity</a>
+        <a href="ai-ml.html">AI / ML</a>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 CyberSchool. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
