@@ -1,152 +1,111 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CyberSchool — Master the Future of Technology</title>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="Cyber School - Learn Web Dev, Data Science, Cybersecurity and AI/ML">
+<title>Cyber School — Learn to Build the Future</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <nav class="navbar">
-    <div class="nav-container">
-      <a href="index.html" class="logo">Cyber<span class="logo-accent">School</span></a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
-        <span class="hamburger"></span>
-      </button>
-      <ul class="nav-links" id="nav-menu">
-        <li><a href="index.html" class="active">Home</a></li>
-        <li class="dropdown">
-          <button type="button" class="dropdown-trigger" aria-expanded="false" aria-haspopup="true">Courses</button>
-          <ul class="dropdown-menu" role="menu">
-            <li><a href="web-dev.html" role="menuitem">Web Development</a></li>
-            <li><a href="data-science.html" role="menuitem">Data Science</a></li>
-            <li><a href="cybersecurity.html" role="menuitem">Cybersecurity</a></li>
-            <li><a href="ai-ml.html" role="menuitem">AI / ML</a></li>
-          </ul>
-        </li>
-        <li><a href="blog.html">Blog</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="#contact" class="btn-nav">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
-
-  <header class="hero scroll-reveal">
-    <div class="hero-content">
-      <p class="hero-eyebrow">Hands-on tech education</p>
-      <h1 class="hero-title gradient-text">Master the Future of Technology</h1>
-      <p class="hero-sub">Project-based tracks in web, data, security, and AI—built for learners who want real skills.</p>
-      <div class="hero-buttons">
-        <a href="#courses" class="btn btn-primary">Explore courses</a>
-        <a href="about.html" class="btn btn-secondary">Our mission</a>
-      </div>
-    </div>
-    <div class="hero-glow" aria-hidden="true"></div>
-  </header>
-
-  <section id="courses" class="section courses-section scroll-reveal">
-    <h2 class="section-title">Featured courses</h2>
-    <p class="section-lead">Pick a path and learn by building—each track ends with a capstone you can show employers.</p>
-    <div class="course-grid">
-      <a href="web-dev.html" class="course-card">
-        <div class="course-icon" aria-hidden="true">◆</div>
-        <h3>Web Dev</h3>
-        <p>HTML/CSS, JavaScript, React, Node.js, and a shipping capstone.</p>
-        <span class="course-tag">View syllabus</span>
-      </a>
-      <a href="data-science.html" class="course-card">
-        <div class="course-icon" aria-hidden="true">◇</div>
-        <h3>Data Science</h3>
-        <p>Python, statistics, visualization, SQL, and applied capstone.</p>
-        <span class="course-tag">View syllabus</span>
-      </a>
-      <a href="cybersecurity.html" class="course-card">
-        <div class="course-icon" aria-hidden="true">◎</div>
-        <h3>Cybersecurity</h3>
-        <p>Fundamentals, pentesting, defense, crypto, and capstone lab.</p>
-        <span class="course-tag">View syllabus</span>
-      </a>
-      <a href="ai-ml.html" class="course-card">
-        <div class="course-icon" aria-hidden="true">✦</div>
-        <h3>AI / ML</h3>
-        <p>ML basics, deep learning, NLP, computer vision, and MLOps.</p>
-        <span class="course-tag">View syllabus</span>
-      </a>
-    </div>
-  </section>
-
-  <section class="section blog-preview scroll-reveal">
-    <h2 class="section-title">From the blog</h2>
-    <div class="blog-grid">
-      <article class="blog-card">
-        <div class="blog-date">Apr 2, 2026</div>
-        <h3>Cybersecurity threats to watch</h3>
-        <p>Supply-chain risk, identity attacks, and what teams are prioritizing this year.</p>
-        <a href="blog.html#threats">Read article →</a>
-      </article>
-      <article class="blog-card">
-        <div class="blog-date">Mar 28, 2026</div>
-        <h3>Python for data work</h3>
-        <p>Why Python still wins for analysis—and where specialized tools fit in.</p>
-        <a href="blog.html#python">Read article →</a>
-      </article>
-      <article class="blog-card">
-        <div class="blog-date">Mar 19, 2026</div>
-        <h3>LLM fine-tuning basics</h3>
-        <p>A practical map from datasets to evaluation without drowning in jargon.</p>
-        <a href="blog.html#llm">Read article →</a>
-      </article>
-    </div>
-  </section>
-
-  <section id="contact" class="section contact-section scroll-reveal">
-    <h2 class="section-title">Contact</h2>
-    <p class="section-lead">Tell us what you want to learn—we’ll reply with next steps.</p>
-    <form class="contact-form" id="contactForm" novalidate>
-      <div class="form-row">
-        <input type="text" name="name" id="name" placeholder="Your name" required autocomplete="name">
-        <input type="email" name="email" id="email" placeholder="Email" required autocomplete="email">
-      </div>
-      <select name="interest" id="interest" aria-label="Course interest">
-        <option value="">Course interest (optional)</option>
-        <option value="web-dev">Web Development</option>
-        <option value="data-science">Data Science</option>
-        <option value="cybersecurity">Cybersecurity</option>
-        <option value="ai-ml">AI / ML</option>
-      </select>
-      <textarea name="message" id="message" rows="5" placeholder="Your message" required></textarea>
-      <button type="submit" class="btn btn-primary">Send message</button>
-      <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-    </form>
-  </section>
-
-  <footer class="footer">
-    <div class="footer-content">
-      <div class="footer-brand">
-        <h3>CyberSchool</h3>
-        <p>Practical tech education for curious builders.</p>
-      </div>
-      <div class="footer-links">
-        <h4>Courses</h4>
-        <a href="web-dev.html">Web Dev</a>
-        <a href="data-science.html">Data Science</a>
-        <a href="cybersecurity.html">Cybersecurity</a>
-        <a href="ai-ml.html">AI / ML</a>
-      </div>
-      <div class="footer-links">
-        <h4>Company</h4>
-        <a href="about.html">About</a>
-        <a href="blog.html">Blog</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <p>&copy; 2026 CyberSchool. All rights reserved.</p>
-    </div>
-  </footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<nav><div class="nav-inner">
+<a href="index.html" class="nav-logo">🎓 Cyber<span>School</span></a>
+<ul class="nav-links" id="navLinks">
+<li><a href="#courses">Courses</a></li>
+<li><a href="blog.html">Blog</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="#contact">Contact</a></li>
+<li><a href="#courses" class="nav-cta">Start Learning →</a></li>
+</ul>
+<button class="nav-toggle" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
+</div></nav>
+<main>
+<section class="hero"><div class="container">
+<div class="hero-badge">🚀 New courses weekly</div>
+<h1>Learn to build<br><span class="a">the future.</span><br>Start <span class="b">today.</span></h1>
+<p>Master Web Dev, Data Science, Cybersecurity and AI/ML with project-based courses built for the real world.</p>
+<div class="hero-actions">
+<a href="#courses" class="btn-primary">Browse Courses →</a>
+<a href="about.html" class="btn-secondary">How it works</a>
+</div>
+<div class="hero-stats">
+<div class="stat-item"><div class="stat-num">4<span>+</span></div><div class="stat-label">Course tracks</div></div>
+<div class="stat-item"><div class="stat-num">100<span>%</span></div><div class="stat-label">Project-based</div></div>
+<div class="stat-item"><div class="stat-num">Free<span>*</span></div><div class="stat-label">Core content</div></div>
+<div class="stat-item"><div class="stat-num">24<span>/7</span></div><div class="stat-label">AI-powered help</div></div>
+</div>
+</div></section>
+<section id="courses"><div class="container">
+<div class="courses-header">
+<div><div class="section-tag">📚 Learning Tracks</div><h2 class="section-title">Choose your path</h2><p class="section-sub">Structured paths from beginner to advanced. Build real projects every step.</p></div>
+<a href="#courses" class="btn-secondary">View all →</a>
+</div>
+<div class="courses-grid">
+<a href="web-dev.html" class="course-card"><div class="course-thumb thumb-web">💻</div><div class="course-body"><div class="course-tag" style="color:#4d9fff">Web Development</div><div class="course-title">Full-Stack Web Dev</div><div class="course-desc">HTML, CSS, JavaScript, React, Node.js and databases through 32 hands-on projects.</div><div class="course-meta"><span>32 lessons · 40hrs</span><span class="course-level level-beginner">Beginner</span></div></div></a>
+<a href="data-science.html" class="course-card"><div class="course-thumb thumb-data">📊</div><div class="course-body"><div class="course-tag" style="color:#2dff9a">Data Science</div><div class="course-title">Data Science & Analytics</div><div class="course-desc">Python, Pandas, visualization, statistics and machine learning with real datasets.</div><div class="course-meta"><span>28 lessons · 35hrs</span><span class="course-level level-inter">Intermediate</span></div></div></a>
+<a href="cybersecurity.html" class="course-card"><div class="course-thumb thumb-cyber">🔐</div><div class="course-body"><div class="course-tag" style="color:#ff6b6b">Cybersecurity</div><div class="course-title">Cybersecurity Fundamentals</div><div class="course-desc">Ethical hacking, network security, penetration testing and defense strategies.</div><div class="course-meta"><span>24 lessons · 30hrs</span><span class="course-level level-inter">Intermediate</span></div></div></a>
+<a href="ai-ml.html" class="course-card"><div class="course-thumb thumb-ai">🤖</div><div class="course-body"><div class="course-tag" style="color:#a78bfa">AI & ML</div><div class="course-title">AI & Machine Learning</div><div class="course-desc">Neural networks, deep learning, LLMs, prompt engineering and AI agent building.</div><div class="course-meta"><span>36 lessons · 45hrs</span><span class="course-level level-advanced">Advanced</span></div></div></a>
+</div>
+</div></section>
+<section><div class="container">
+<div class="section-tag">⚡ Why Cyber School</div>
+<h2 class="section-title">Built different.</h2>
+<p class="section-sub">No boring lectures. Every lesson is hands-on, practical, and immediately applicable.</p>
+<div class="features-grid">
+<div class="feature-card"><span class="feature-icon">🏗️</span><div class="feature-title">Project-Based Learning</div><div class="feature-desc">Build real projects from day one. Your portfolio grows as you learn.</div></div>
+<div class="feature-card"><span class="feature-icon">🤖</span><div class="feature-title">AI-Powered Help</div><div class="feature-desc">Get instant help from AI tutors available 24/7. Never get stuck.</div></div>
+<div class="feature-card"><span class="feature-icon">🔄</span><div class="feature-title">Always Updated</div><div class="feature-desc">Curriculum updated weekly with the latest tools and practices.</div></div>
+<div class="feature-card"><span class="feature-icon">🌍</span><div class="feature-title">Learn Anywhere</div><div class="feature-desc">Mobile-friendly. Learn offline. No excuses.</div></div>
+<div class="feature-card"><span class="feature-icon">👥</span><div class="feature-title">Community</div><div class="feature-desc">Join thousands of learners. Share projects. Get feedback.</div></div>
+<div class="feature-card"><span class="feature-icon">🎯</span><div class="feature-title">Career-Focused</div><div class="feature-desc">Every track maps to real job roles. Learn what employers want.</div></div>
+</div>
+</div></section>
+<section><div class="container">
+<div class="courses-header">
+<div><div class="section-tag">📰 Latest Posts</div><h2 class="section-title">Learn from the blog</h2></div>
+<a href="blog.html" class="btn-secondary">All posts →</a>
+</div>
+<div class="blog-grid">
+<a href="blog.html" class="blog-card"><div class="blog-tag">Web Development</div><div class="blog-title">10 CSS Tricks Every Developer Should Know in 2026</div><div class="blog-excerpt">Modern CSS has evolved dramatically. Container queries, cascade layers, and new color functions change everything.</div><div class="blog-meta"><span>5 min read</span><span>Apr 2026</span></div></a>
+<a href="blog.html" class="blog-card"><div class="blog-tag">AI & ML</div><div class="blog-title">Building Your First AI Agent with OpenClaw</div><div class="blog-excerpt">AI agents are the future of automation. Learn how to build one from scratch using open-source tools.</div><div class="blog-meta"><span>8 min read</span><span>Apr 2026</span></div></a>
+<a href="blog.html" class="blog-card"><div class="blog-tag">Cybersecurity</div><div class="blog-title">OWASP Top 10 Explained for Beginners</div><div class="blog-excerpt">Understanding the most critical web application security risks and how to protect against them.</div><div class="blog-meta"><span>6 min read</span><span>Mar 2026</span></div></a>
+</div>
+</div></section>
+<div class="container"><div class="cta-section">
+<h2>Ready to level up your skills?</h2>
+<p>Join thousands of learners building their future. Start free today.</p>
+<a href="#courses" class="btn-primary" style="font-size:17px;padding:16px 40px">Start Learning Free →</a>
+</div></div>
+<section id="contact"><div class="container">
+<div class="section-tag">📬 Get in Touch</div>
+<h2 class="section-title">Contact us</h2>
+<div class="contact-grid">
+<div>
+<div class="form-group"><label class="form-label">Your name</label><input type="text" class="form-input" placeholder="John Doe"></div>
+<div class="form-group"><label class="form-label">Email</label><input type="email" class="form-input" placeholder="john@example.com"></div>
+<div class="form-group"><label class="form-label">Message</label><textarea class="form-textarea" placeholder="Tell us what you want to learn..."></textarea></div>
+<button class="btn-primary" style="width:100%;justify-content:center" onclick="this.textContent='✅ Sent!';setTimeout(()=>this.textContent='Send Message →',3000)">Send Message →</button>
+</div>
+<div class="contact-info">
+<h3>We would love to hear from you</h3>
+<p>Questions about courses, suggestions, or just want to say hi — we are here.</p>
+<div class="contact-items">
+<div class="contact-item"><span>🌐</span><span>tomtang520.github.io/cyber-school</span></div>
+<div class="contact-item"><span>💬</span><span>Telegram: @Javiscode_bot</span></div>
+<div class="contact-item"><span>📦</span><span>GitHub: tomtang520/cyber-school</span></div>
+</div>
+</div>
+</div>
+</div></section>
+</main>
+<footer><div class="footer-inner">
+<div class="footer-top">
+<div class="footer-brand"><a href="index.html" class="nav-logo">🎓 Cyber<span>School</span></a><p>Project-based tech education for the next generation of builders. Free, practical, always up-to-date.</p></div>
+<div class="footer-col"><h4>Courses</h4><ul><li><a href="web-dev.html">Web Development</a></li><li><a href="data-science.html">Data Science</a></li><li><a href="cybersecurity.html">Cybersecurity</a></li><li><a href="ai-ml.html">AI & ML</a></li></ul></div>
+<div class="footer-col"><h4>Resources</h4><ul><li><a href="blog.html">Blog</a></li><li><a href="about.html">About</a></li><li><a href="#contact">Contact</a></li></ul></div>
+<div class="footer-col"><h4>Built with</h4><ul><li><a href="https://github.com/tomtang520/cyber-school">GitHub</a></li><li><a href="#">OpenClaw AI</a></li><li><a href="#">Jarvis Agent</a></li></ul></div>
+</div>
+<div class="footer-bottom"><span>© 2026 Cyber School · Built by <a href="https://github.com/tomtang520">tomtang520</a></span><span>Powered by <a href="#">OpenClaw AI Team</a></span></div>
+</div></footer>
+<script src="script.js"></script>
+</body></html>

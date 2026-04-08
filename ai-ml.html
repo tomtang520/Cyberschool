@@ -1,141 +1,53 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AI / ML — CyberSchool</title>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>AI and ML - Cyber School</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <nav class="navbar">
-    <div class="nav-container">
-      <a href="index.html" class="logo">Cyber<span class="logo-accent">School</span></a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
-        <span class="hamburger"></span>
-      </button>
-      <ul class="nav-links" id="nav-menu">
-        <li><a href="index.html">Home</a></li>
-        <li class="dropdown">
-          <button type="button" class="dropdown-trigger" aria-expanded="false" aria-haspopup="true">Courses</button>
-          <ul class="dropdown-menu" role="menu">
-            <li><a href="web-dev.html" role="menuitem">Web Development</a></li>
-            <li><a href="data-science.html" role="menuitem">Data Science</a></li>
-            <li><a href="cybersecurity.html" role="menuitem">Cybersecurity</a></li>
-            <li><a href="ai-ml.html" role="menuitem">AI / ML</a></li>
-          </ul>
-        </li>
-        <li><a href="blog.html">Blog</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="index.html#contact" class="btn-nav">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
-
-  <header class="page-hero scroll-reveal">
-    <h1>AI / Machine Learning</h1>
-    <p>Classical ML through MLOps—expand each module to see lesson titles and project checkpoints.</p>
-  </header>
-
-  <div class="modules" data-accordion-single>
-    <div class="module">
-      <button class="module-header" type="button" aria-expanded="false">
-        <span>Module 1 — ML Basics</span>
-        <span class="module-chevron" aria-hidden="true">›</span>
-      </button>
-      <div class="module-body">
-        <ul>
-          <li>Lesson: Supervised vs unsupervised framing</li>
-          <li>Lesson: Train/validation/test and leakage</li>
-          <li>Lesson: Linear models, trees, and ensembles (overview)</li>
-          <li>Lesson: Mini project — baseline + metrics</li>
-        </ul>
-      </div>
-    </div>
-    <div class="module">
-      <button class="module-header" type="button" aria-expanded="false">
-        <span>Module 2 — Deep Learning</span>
-        <span class="module-chevron" aria-hidden="true">›</span>
-      </button>
-      <div class="module-body">
-        <ul>
-          <li>Lesson: Neural nets, activations, and optimization</li>
-          <li>Lesson: CNNs for images (concept + small lab)</li>
-          <li>Lesson: Regularization and debugging training</li>
-          <li>Lesson: Mini project — transfer learning intro</li>
-        </ul>
-      </div>
-    </div>
-    <div class="module">
-      <button class="module-header" type="button" aria-expanded="false">
-        <span>Module 3 — NLP</span>
-        <span class="module-chevron" aria-hidden="true">›</span>
-      </button>
-      <div class="module-body">
-        <ul>
-          <li>Lesson: Tokenization, embeddings, and transformers (high level)</li>
-          <li>Lesson: Fine-tuning workflow and evaluation</li>
-          <li>Lesson: Safety, bias, and prompt hygiene</li>
-          <li>Lesson: Mini project — text classifier or summarizer</li>
-        </ul>
-      </div>
-    </div>
-    <div class="module">
-      <button class="module-header" type="button" aria-expanded="false">
-        <span>Module 4 — CV</span>
-        <span class="module-chevron" aria-hidden="true">›</span>
-      </button>
-      <div class="module-body">
-        <ul>
-          <li>Lesson: Augmentation and data quality</li>
-          <li>Lesson: Object detection vs segmentation (overview)</li>
-          <li>Lesson: Deployment constraints (latency, hardware)</li>
-          <li>Lesson: Mini project — small vision pipeline</li>
-        </ul>
-      </div>
-    </div>
-    <div class="module">
-      <button class="module-header" type="button" aria-expanded="false">
-        <span>Module 5 — MLOps</span>
-        <span class="module-chevron" aria-hidden="true">›</span>
-      </button>
-      <div class="module-body">
-        <ul>
-          <li>Lesson: Packaging, environments, and reproducibility</li>
-          <li>Lesson: Experiment tracking and model registry (intro)</li>
-          <li>Lesson: Serving, monitoring drift, and rollbacks</li>
-          <li>Capstone checkpoint: End-to-end ML system outline</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-
-  <footer class="footer">
-    <div class="footer-content">
-      <div class="footer-brand">
-        <h3>CyberSchool</h3>
-        <p>Practical tech education for curious builders.</p>
-      </div>
-      <div class="footer-links">
-        <h4>Courses</h4>
-        <a href="web-dev.html">Web Dev</a>
-        <a href="data-science.html">Data Science</a>
-        <a href="cybersecurity.html">Cybersecurity</a>
-        <a href="ai-ml.html">AI / ML</a>
-      </div>
-      <div class="footer-links">
-        <h4>Company</h4>
-        <a href="about.html">About</a>
-        <a href="blog.html">Blog</a>
-        <a href="index.html#contact">Contact</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <p>&copy; 2026 CyberSchool. All rights reserved.</p>
-    </div>
-  </footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<nav><div class="nav-inner">
+<a href="index.html" class="nav-logo">🎓 Cyber<span>School</span></a>
+<ul class="nav-links" id="navLinks">
+<li><a href="index.html#courses">Courses</a></li>
+<li><a href="blog.html">Blog</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="index.html#contact">Contact</a></li>
+<li><a href="index.html#courses" class="nav-cta">Start Learning</a></li>
+</ul>
+<button class="nav-toggle" onclick="toggleNav()">☰</button>
+</div></nav>
+<main>
+<section class="hero" style="padding:120px 0 80px"><div class="container">
+<div class="hero-badge" style="color:#a78bfa">🤖 AI and ML</div>
+<h1 style="font-size:clamp(36px,5vw,64px)">AI and Machine Learning</h1>
+<p>Neural networks, deep learning, LLMs, prompt engineering and building AI agents.</p>
+<div class="hero-actions">
+<a href="index.html#contact" class="btn-primary">Enroll Free</a>
+<a href="index.html" class="btn-secondary">Back to Home</a>
+</div>
+</div></section>
+<section><div class="container">
+<div class="section-tag">📋 Curriculum</div>
+<h2 class="section-title">What you will learn</h2>
+<div class="features-grid" style="margin-top:32px">
+<div class="feature-card"><span class="feature-icon">📖</span><div class="feature-title">Module 1: Foundations</div><div class="feature-desc">Core concepts and environment setup. Get running fast.</div></div>
+<div class="feature-card"><span class="feature-icon">🛠️</span><div class="feature-title">Module 2: Core Skills</div><div class="feature-desc">Deep dive into essential tools and techniques.</div></div>
+<div class="feature-card"><span class="feature-icon">🚀</span><div class="feature-title">Module 3: Projects</div><div class="feature-desc">Build real-world projects for your portfolio.</div></div>
+<div class="feature-card"><span class="feature-icon">🎯</span><div class="feature-title">Module 4: Advanced</div><div class="feature-desc">Advanced patterns and industry best practices.</div></div>
+</div>
+</div></section>
+<div class="container"><div class="cta-section">
+<h2>Ready to start learning?</h2>
+<p>Free access. Start immediately. Build real projects.</p>
+<a href="index.html#contact" class="btn-primary" style="font-size:17px;padding:16px 40px">Enroll Free</a>
+</div></div>
+</main>
+<footer><div class="footer-inner">
+<div class="footer-bottom" style="border-top:none;padding-top:0">
+<span>© 2026 Cyber School · <a href="https://github.com/tomtang520/cyber-school">GitHub</a></span>
+<span>Powered by <a href="#">OpenClaw AI Team</a></span>
+</div></div></footer>
+<script src="script.js"></script>
+</body></html>

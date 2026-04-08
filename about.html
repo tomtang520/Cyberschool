@@ -1,95 +1,53 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About — CyberSchool</title>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>About - Cyber School</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <nav class="navbar">
-    <div class="nav-container">
-      <a href="index.html" class="logo">Cyber<span class="logo-accent">School</span></a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
-        <span class="hamburger"></span>
-      </button>
-      <ul class="nav-links" id="nav-menu">
-        <li><a href="index.html">Home</a></li>
-        <li class="dropdown">
-          <button type="button" class="dropdown-trigger" aria-expanded="false" aria-haspopup="true">Courses</button>
-          <ul class="dropdown-menu" role="menu">
-            <li><a href="web-dev.html" role="menuitem">Web Development</a></li>
-            <li><a href="data-science.html" role="menuitem">Data Science</a></li>
-            <li><a href="cybersecurity.html" role="menuitem">Cybersecurity</a></li>
-            <li><a href="ai-ml.html" role="menuitem">AI / ML</a></li>
-          </ul>
-        </li>
-        <li><a href="blog.html">Blog</a></li>
-        <li><a href="about.html" class="active">About</a></li>
-        <li><a href="index.html#contact" class="btn-nav">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
-
-  <section class="section scroll-reveal">
-    <h1 class="section-title gradient-text">Our mission</h1>
-    <div class="mission-block">
-      <p>
-        CyberSchool exists to shorten the gap between curiosity and employable skill. We believe the best way to learn technology is to build it—under constraints that mirror real teams, real deadlines, and real tradeoffs.
-      </p>
-      <p>
-        Whether you are switching careers or leveling up, our tracks emphasize projects you can explain in an interview, artifacts you can publish, and habits that keep you current as tools evolve.
-      </p>
-    </div>
-
-    <h2 class="section-title" style="margin-top: 2.5rem;">What we stand for</h2>
-    <div class="values-grid">
-      <div class="value-card">
-        <h3>Project-Based</h3>
-        <p>Every module pushes you toward tangible output—less passive watching, more shipping.</p>
-      </div>
-      <div class="value-card">
-        <h3>Community</h3>
-        <p>Learn alongside peers, share reviews, and practice explaining technical decisions clearly.</p>
-      </div>
-      <div class="value-card">
-        <h3>Current</h3>
-        <p>Curriculum is refreshed to reflect modern stacks, responsible AI practices, and security basics.</p>
-      </div>
-      <div class="value-card">
-        <h3>Career</h3>
-        <p>We connect skills to outcomes: portfolios, capstones, and communication—not just certificates.</p>
-      </div>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <div class="footer-content">
-      <div class="footer-brand">
-        <h3>CyberSchool</h3>
-        <p>Practical tech education for curious builders.</p>
-      </div>
-      <div class="footer-links">
-        <h4>Courses</h4>
-        <a href="web-dev.html">Web Dev</a>
-        <a href="data-science.html">Data Science</a>
-        <a href="cybersecurity.html">Cybersecurity</a>
-        <a href="ai-ml.html">AI / ML</a>
-      </div>
-      <div class="footer-links">
-        <h4>Company</h4>
-        <a href="about.html">About</a>
-        <a href="blog.html">Blog</a>
-        <a href="index.html#contact">Contact</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <p>&copy; 2026 CyberSchool. All rights reserved.</p>
-    </div>
-  </footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<nav><div class="nav-inner">
+<a href="index.html" class="nav-logo">🎓 Cyber<span>School</span></a>
+<ul class="nav-links" id="navLinks">
+<li><a href="index.html#courses">Courses</a></li>
+<li><a href="blog.html">Blog</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="index.html#contact">Contact</a></li>
+<li><a href="index.html#courses" class="nav-cta">Start Learning</a></li>
+</ul>
+<button class="nav-toggle" onclick="toggleNav()">☰</button>
+</div></nav>
+<main>
+<section class="hero" style="padding:120px 0 80px"><div class="container">
+<div class="hero-badge" style="color:#00d4ff">🎓 About</div>
+<h1 style="font-size:clamp(36px,5vw,64px)">About Cyber School</h1>
+<p>We believe everyone deserves world-class tech education. Built by learners, for learners.</p>
+<div class="hero-actions">
+<a href="index.html#contact" class="btn-primary">Enroll Free</a>
+<a href="index.html" class="btn-secondary">Back to Home</a>
+</div>
+</div></section>
+<section><div class="container">
+<div class="section-tag">📋 Curriculum</div>
+<h2 class="section-title">What you will learn</h2>
+<div class="features-grid" style="margin-top:32px">
+<div class="feature-card"><span class="feature-icon">📖</span><div class="feature-title">Module 1: Foundations</div><div class="feature-desc">Core concepts and environment setup. Get running fast.</div></div>
+<div class="feature-card"><span class="feature-icon">🛠️</span><div class="feature-title">Module 2: Core Skills</div><div class="feature-desc">Deep dive into essential tools and techniques.</div></div>
+<div class="feature-card"><span class="feature-icon">🚀</span><div class="feature-title">Module 3: Projects</div><div class="feature-desc">Build real-world projects for your portfolio.</div></div>
+<div class="feature-card"><span class="feature-icon">🎯</span><div class="feature-title">Module 4: Advanced</div><div class="feature-desc">Advanced patterns and industry best practices.</div></div>
+</div>
+</div></section>
+<div class="container"><div class="cta-section">
+<h2>Ready to start learning?</h2>
+<p>Free access. Start immediately. Build real projects.</p>
+<a href="index.html#contact" class="btn-primary" style="font-size:17px;padding:16px 40px">Enroll Free</a>
+</div></div>
+</main>
+<footer><div class="footer-inner">
+<div class="footer-bottom" style="border-top:none;padding-top:0">
+<span>© 2026 Cyber School · <a href="https://github.com/tomtang520/cyber-school">GitHub</a></span>
+<span>Powered by <a href="#">OpenClaw AI Team</a></span>
+</div></div></footer>
+<script src="script.js"></script>
+</body></html>
